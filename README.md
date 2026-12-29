@@ -10,7 +10,7 @@ The project demonstrates the practical implementation of Java GUI development us
 
 ## Application Preview
 
-![Java Swing Simple Calculator](screenshots/calculator-screenshot.png)
+![Java Swing Simple Calculator](screenshots/Simple_Calculator.png)
 
 
 
