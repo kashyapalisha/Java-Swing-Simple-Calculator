@@ -8,6 +8,12 @@ The Simple Calculator is a desktop application built using Java. It provides an 
 
 The project demonstrates the practical implementation of Java GUI development using Swing and AWT.
 
+## Application Preview
+
+![Java Swing Simple Calculator](screenshots/calculator-screenshot.png)
+
+
+
 ## Features
 
 - Basic arithmetic operations: Addition, Subtraction, Multiplication, and Division.
